@@ -1,9 +1,11 @@
 # Homebrew tap for Cahoots
 
-See what you and your AI have been up to: a year-in-review (or a week, or a day) for people who build with Claude Code.
+[Cahoots](https://github.com/bensonbjacob/cahoots) is a year-in-review for people who build with Claude Code. It turns your sessions and git history into cards you can share.
 
 ```bash
 brew install bensonbjacob/cahoots/cahoots
+cahoots sample    # look around with invented data
+cahoots           # make your own cards
 ```
 
-The first release is on its way. Until then this tap holds the name.
+To update: `brew update && brew upgrade cahoots`. Questions and problems: [Cahoots issues](https://github.com/bensonbjacob/cahoots/issues).
